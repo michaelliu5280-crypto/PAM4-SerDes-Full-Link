@@ -1,0 +1,8 @@
+case,worst_Q,source
+Nominal,7.5153,Original report p46
+Ideal inner level,8.7659,Original report p46
+Zero RX offset,7.5153,Original report p46
+Near-ideal ADC,8.7694,Original report p46
+Near-ideal RX BW,9.2113,Original report p46
+Near-ideal TX BW,8.6599,Original report p46
+Zero frequency offset,7.5198,Original report p46
