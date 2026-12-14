@@ -1,0 +1,164 @@
+
+================================================================================================================
+PROJECT 10 - FINAL INTEGRATED SERDES SIMULATOR
+CASE: NOMINAL + NOMINAL RJ/SJ
+================================================================================================================
+
+Total behavioral FEC codewords = 772
+Total transmitted bits         = 419,968
+FEC padding                     = 0 bits
+
+PAM4 symbols                    = 209,984
+Symbol rate                     = 56.0 GBd
+Raw coded bit rate              = 112.0 Gb/s
+UI                              = 17.8571 ps
+
+
+================================================================================================================
+ACTIVE VERIFICATION CASE
+================================================================================================================
+
+Case                            = NOMINAL
+Frequency offset                = +50.0 ppm
+Nominal RJ                      = 0.0100 UI RMS
+Nominal SJ                      = 0.0500 UIpp @ 40.0 MHz
+Reflection                      = 0.0% @ +3 UI
+Notch                           = 18.0 GHz / 0.0 dB / 4.0 GHz FWHM
+Crosstalk                       = OFF dB RMS
+
+================================================================================================================
+CHANNEL
+================================================================================================================
+
+Nyquist frequency               = 28.00 GHz
+Channel loss @ Nyquist          = 11.981 dB
+Propagation delay               = 1.000 ns
+Propagation delay               = 448 samples
+
+CTLE zero                       = 10.000 GHz
+CTLE pole                       = 15.849 GHz
+CTLE HF boost                   = 4.00 dB
+
+================================================================================================================
+RX ANALOG FRONT-END
+================================================================================================================
+
+Injected RX offset              = +0.350000
+Estimated RX offset             = +0.349166
+Residual offset                 = +0.000834
+
+AGC target RMS                  = 2.204824
+AGC gain                        = 2.517440
+
+================================================================================================================
+ADC
+================================================================================================================
+
+Nominal ADC bits                = 6
+Target ENOB                     = 5
+ADC input peak                  = 4.517395
+ADC full-scale                  = +/- 3.839786
+ADC quantization step           = 0.119993
+ADC internal noise sigma        = 0.059997
+ADC clipping rate               = 0.067602
+
+================================================================================================================
+TIMING ACQUISITION / CDR
+================================================================================================================
+
+Coarse timing offset            = 458 samples
+Coarse training correlation     = 0.977509
+
+Injected frequency offset       = +50.000 ppm
+Nominal RJ                      = 0.0100 UI RMS
+Nominal SJ                      = 0.0500 UIpp @ 40.0 MHz
+Mean CDR frequency correction   = -50.124 ppm
+Timing bias                     = -0.030795 UI
+Timing RMS                      = 0.020954 UI
+Max |timing error|              = 0.102240 UI
+0.5-UI slip proxy               = False
+
+================================================================================================================
+RX EQUALIZATION
+================================================================================================================
+
+FFE:
+  w_pre                         = -0.08534801
+  main                          = +1.00000000
+  w_post                        = -0.17017859
+  side-tap magnitude            = 0.19038129
+  allowed side magnitude        = 0.26743094
+  noise penalty                 = 0.154625 dB
+  budget-hit count              = 0
+
+DFE:
+  b1                            = -0.01839228
+  b2                            = +0.01097388
+  b3                            = -0.03152817
+  sum |b|                       = 0.06089433
+
+Final thresholds:
+  T0                            = -1.92555033
+  T1                            = -0.00360246
+  T2                            = +1.92299546
+
+================================================================================================================
+FINAL VALIDATION - NOMINAL
+================================================================================================================
+
+Validation symbols              = 163,200
+Validation bits                 = 326,400
+
+Final PAM4 cluster statistics:
+
+  Level -3.00: mean = -2.99499786, std = 0.11917338
+  Level -0.85: mean = -0.85092765, std = 0.12094156
+  Level +0.85: mean = +0.85445648, std = 0.12033913
+  Level +3.00: mean = +2.99675631, std = 0.11972047
+
+Vertical eye margins:
+
+  Lower   spacing = 2.144070, Q-left = 8.9739, Q-right = 8.8855, worst-Q = 8.8855
+  Middle  spacing = 1.705384, Q-left = 7.0061, Q-right = 7.1303, worst-Q = 7.0061
+  Upper   spacing = 2.142300, Q-left = 8.8794, Q-right = 8.9689, worst-Q = 8.8794
+
+Overall worst vertical Q        = 7.006071
+
+Pre-FEC:
+  0 observed errors / 326,400; 95% upper = 9.178e-06
+  Maximum observed bit burst    = 0
+
+Behavioral FEC:
+  Codeword length               = 544
+  Correction capability         = 15
+  Mean errors / CW              = 0.000000
+  P99 errors / CW               = 0.000
+  Max errors / CW               = 0
+  Codeword failure rate         = 0.000000e+00
+
+Post-FEC:
+  0 observed errors / 326,400; 95% upper = 9.178e-06
+
+================================================================================================================
+PROJECT 10 FINAL CHECK - NOMINAL
+================================================================================================================
+
+CDR stability / no-slip         : PASS
+Vertical Q >= 3.0               : PASS
+FFE noise penalty <= 0.3 dB     : PASS
+Post-FEC <= 1e-5 @ 95% stat.    : PASS
+
+Horizontal bathtub             : INHERITED Project 9; not rerun in this script
+BER-qualified JTOL             : INHERITED Project 9; not rerun in this script
+Behavioral FEC                 : system abstraction, not real codec
+Current case result             : PASS
+
+================================================================================================================
+PHASE 10.5E COMPLETE
+================================================================================================================
+
+Architecture was NOT retuned during validation.
+
+Next phase:
+PHASE 10.4 - LINK / MARGIN BUDGET
+
