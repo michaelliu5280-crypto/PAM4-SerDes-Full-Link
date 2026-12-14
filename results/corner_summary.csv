@@ -1,6 +1,0 @@
-case,offset_ppm,worst_vertical_Q,ffe_noise_penalty_dB,dfe_abs_sum,mean_cdr_correction_ppm,timing_std_UI,slip_proxy,validation_bits,pre_fec_bit_errors,pre_fec_BER,post_fec_proxy_bit_errors,post_fec_proxy_upper95,max_bit_errors_per_CW,case_status
-nominal,50.0,7.006071,0.154625,0.06089433,-50.124,0.020954,False,326400,0,0.0,0,9.17805920963577e-06,0,PASS
-reflection,50.0,7.364425,0.294152,0.23531438,-49.805,0.020961,False,326400,0,0.0,0,9.17805920963577e-06,0,PASS
-deep_notch,50.0,2.226488,0.118027,0.48096013,-49.874,0.021007,False,326400,1391,0.004261642156862745,0,9.17805920963577e-06,14,FAIL / OPEN
-crosstalk,50.0,3.375989,0.207641,0.05949189,-49.887,0.020939,False,326400,0,0.0,0,9.17805920963577e-06,0,PASS
-combined,500.0,2.57604,0.113914,0.20903541,-499.627,0.020756,False,326400,357,0.00109375,0,9.17805920963577e-06,4,FAIL / OPEN
